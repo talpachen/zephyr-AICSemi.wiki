@@ -18,4 +18,7 @@ Welcome to the zephyr-AICSemi wiki!
 ## 清理
 1. `cd ~/zephyrproject/zephyr`
 2. `rm -rf ./build`
+## 自动清理
+1. `west config build.pristine auto`
+
 
