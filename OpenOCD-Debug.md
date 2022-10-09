@@ -5,3 +5,12 @@
 * `./bootstrap`
 * `./configure --enable-cmsis-dap`
 * `make -j4`
+* `sudo make install`
+
+# Config
+* `...`
+* `...`
+* `...`
+* `...`
+* `...`
+* `...`
